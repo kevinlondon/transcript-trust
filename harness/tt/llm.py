@@ -126,7 +126,8 @@ class LLM:
             "messages": messages,
             "temperature": self.temperature,
             "reasoning": {"enabled": True} if think else {"enabled": False},
-            "max_tokens": max_tokens or 16000,  # long transcripts + reasoning can exhaust smaller caps
+            "max_tokens": max_tokens
+            or 16000,  # long transcripts + reasoning can exhaust smaller caps
             "usage": {"include": True},
         }
         if tools:
