@@ -57,7 +57,8 @@ def render_answer(r):
 
 
 def main():
-    run_dir = Path(sys.argv[1])
+    # Defaults to the published follow-up run, as unpacked by unpack_raw.py.
+    run_dir = Path(sys.argv[1] if len(sys.argv) > 1 else "runs/followup-20261102-224408")
     rows = [json.loads(p.read_text()) for p in run_dir.glob("*.json") if p.name != "config.json"]
     assert len(rows) == 75
     by_source = {r["source"]: r for r in rows}

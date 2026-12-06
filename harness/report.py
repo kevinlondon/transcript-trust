@@ -69,5 +69,9 @@ def main(path):
             print(f"  {condition} / {m}: {evidence[:200]}")
 
 
-if __name__ == "__main__":
+def cli():
     main(sys.argv[1] if len(sys.argv) > 1 else sorted(Path("runs").iterdir())[-1])
+
+
+if __name__ == "__main__":
+    cli()
