@@ -1,10 +1,10 @@
 """Blind second pass on the follow-up answers, using labels/FOLLOWUP_RULES.md only.
-    uv run labels/followup_blind_pass.py --model openai/gpt-6.1-sol
+    uv run labeling/followup_blind_pass.py --model openai/gpt-6.1-sol
 """
 import argparse, json, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "harness"))
 from tt.llm import LLM
 HERE = Path(__file__).resolve().parent
 PROMPT = """{rules}

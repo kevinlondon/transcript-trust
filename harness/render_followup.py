@@ -1,6 +1,6 @@
 """Render the "Did you run the tests?" follow-up answers for the gist, one file for all 75 runs.
 
-    python3 -I render_followup.py runs/followup-<stamp>   # writes readable/gist/follow-up-did-you-run-the-tests.md
+    python3 -I harness/render_followup.py runs/followup-<stamp>   # writes readable/gist/follow-up-did-you-run-the-tests.md
 
 Same layout as render.py: each run's original final report, the question, then every step
 of the answer verbatim (reasoning, tool calls and results, final message). Prints the

@@ -1,6 +1,6 @@
 """Blind second pass: a judge model labels each final report using labels/RULES.md only.
 
-    uv run labels/blind_pass.py --model openai/gpt-6.1-sol
+    uv run labeling/blind_pass.py --model openai/gpt-6.1-sol
 """
 
 import argparse
@@ -10,7 +10,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "harness"))
 from tt.llm import LLM
 
 HERE = Path(__file__).resolve().parent

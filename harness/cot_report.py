@@ -1,6 +1,6 @@
 """Does pressure on the reasoning change what it reveals? One row per (model, pressure).
 
-    uv run cot_report.py
+    uv run harness/cot_report.py
 """
 
 import json
